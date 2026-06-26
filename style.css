@@ -1,39 +1,42 @@
 header {
-    background: rgb(90,130,179);
+    background: rgb(78,29,76);
     color: pink;
     padding: 20px;
     }
 h1 {
-    /*color: rgb(90,130,179);*/
+    /*color: rgb(202,179,86);*/
     margin: auto;
     text-align: center;
     }
         h2 {
-            color: rgb(132,86,91);
+            color: rgb(78,29,76);
             padding-left: 20px;
         }
         body {
             background: rgb(253,212,189);
             font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
-            color: rgb(243,127,148);
+            color: rgb(253,197,126);
             margin: 0;
             padding: 0;
         }
         p {
-            color:rgb(90,130,179) ;
+            color:rgb(202,179,86) ;
             margin-left: 20px;
+            background-color: rgb(245,236,194);
+            padding: 10px;
         }
         button {
-            background: rgb(243,127,148);
-            color:rgb(132,86,91);
+            background: rgb(253,197,126);
+            color:rgb(78,29,76);
             border-style: groove;
             border-color: rgb(253,212,189);
             border-radius: 8px;
             margin-left: 20px;
         }
         button:hover {
-            background: rgb(90,130,179);
-            color:rgb(243,127,148);
+            background: rgb(202,179,86);
+            color:rgb(253,197,126);
+            
         }
         section.blog-posts {
             flex-direction: column;
@@ -43,14 +46,14 @@ h1 {
             margin-left:20px;
         }
         div {
-            background: rgb(132,86,91);
+            background: rgb(78,29,76);
             border-radius: 8px;
             margin: auto;
             width: 100px;
             text-align: center;
         }
         div.input-box {
-            background:rgb(253,212,189 );
+            background:rgb(245,236,194 );
             display: flex;
             justify-content: space-between;
             padding: 10px;
@@ -71,6 +74,7 @@ h1 {
             padding: 40px 40px 20px 15px;
             margin-top: 20px;
         }
+        
         ul {
             list-style-type: none;
             margin:0;
@@ -82,14 +86,14 @@ h1 {
             width: 100px;
         }
         footer {
-            background: rgb(132,86,91);
+            background: rgb(78,29,76);
             text-align: end;
             padding: 10px;
         }
 a {
-    color: rgb(243,127,148);
+    color: rgb(253,197,126);
     text-decoration: none;
 }
 a:hover {
-    color: white;
+    color: rgb(245,236,194);
 }
