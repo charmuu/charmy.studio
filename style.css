@@ -49,6 +49,28 @@ h1 {
             width: 100px;
             text-align: center;
         }
+        div.input-box {
+            background:rgb(253,212,189 );
+            display: flex;
+            justify-content: space-between;
+            padding: 10px;
+            margin: 5px;
+        }
+        input {
+            width: 100%;
+        }
+        div.login-button {
+            margin: 0px;
+        }
+
+        div.login-container {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-evenly;
+            border-radius:3px;
+            padding: 40px 40px 20px 15px;
+            margin-top: 20px;
+        }
         ul {
             list-style-type: none;
             margin:0;
